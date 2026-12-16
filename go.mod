@@ -3,7 +3,7 @@ module github.com/Walzen-Group/ntfy-go-toaster
 go 1.22.0
 
 require (
-	github.com/Walzen-Group/golang-toast-11 v0.0.4
+	github.com/Walzen-Group/golang-toast-11 v0.0.5-0.20261216160815-9f3c93621ee9
 	github.com/getlantern/systray v1.2.2
 	github.com/sirupsen/logrus v1.9.3
 	gopkg.in/yaml.v2 v2.4.0
@@ -21,7 +21,6 @@ require (
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-stack/stack v1.8.1 // indirect
 	github.com/kyokomi/emoji v2.2.4+incompatible
-	github.com/nu7hatch/gouuid v0.0.0-20131221200532-179d4d0c4d8d // indirect
 	github.com/oxtoacart/bpool v0.0.0-20190530202638-03653db5a59c // indirect
 	go.opentelemetry.io/otel v1.27.0 // indirect
 	go.opentelemetry.io/otel/metric v1.27.0 // indirect
